@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебный интернет-магазин.">
+  <title>Учебный интернет-магазин</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">ShopProject</a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item">
+            <a class="site-nav__link site-nav__link--active" href="index.html">Главная</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="catalog.html">Каталог</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="contacts.html">Контакты</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="#advantages">Преимущества</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="#popular">Популярные товары</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="reviews.html">Отзывы</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="feedback.html">Обратная связь</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="hero__title">Учебный интернет-магазин</h1>
+      <p class="hero__description">
+        Добро пожаловать в наш учебный интернет-магазин!
+      </p>
+      <a class="button button--primary" href="#popular">Посмотреть товары</a>
+    </section>
+
+    <section class="section" id="advantages">
+      <h2 class="section__title">Наши преимущества</h2>
+      <ul class="advantages-list">
+        <li class="advantages-list__item">Удобный каталог товаров</li>
+        <li class="advantages-list__item">Подробная информация о товарах</li>
+        <li class="advantages-list__item">Простая форма заказа</li>
+      </ul>
+    </section>
+
+    <section class="section" id="popular">
+      <div class="products-grid">
+        <h2 class="products-grid__title">Популярные товары</h2>
+
+        <article class="product-card">
+          <h3 class="product-card__title">Тапочки миньоны</h3>
+
+          <img
+            class="product-card__image"
+            src="https://magicmag.net/image/cache/catalog/items/2976/tapochki-minon-7-1398x1398.jpg"
+            alt="Тапочки в виде миньонов"
+          >
+
+          <p class="product-card__description">
+            Мягкие, удобные и красивые тапочки в виде миньонов.
+            Наличие размеров уточнять у менеджера.
+          </p>
+
+          <p class="product-card__price">1500 руб.</p>
+
+          <button
+            class="button button--primary product-card__button"
+            type="button"
+            data-product="Тапочки миньоны"
+          >
+            Заказать
+          </button>
+        </article>
+
+        <article class="product-card">
+          <h3 class="product-card__title">Кружка миньон</h3>
+
+          <img
+            class="product-card__image"
+            src="https://avatars.mds.yandex.net/i?id=903f95cbf3c972680121337d0cf85c90_l-5229226-images-thumbs&amp;n=13"
+            alt="Кружка с миньоном"
+          >
+
+          <p class="product-card__description">
+            Красивая и удобная кружка с изображением миньона.
+            Отличный подарок для любителей миньонов.
+          </p>
+
+          <p class="product-card__price">700 руб.</p>
+
+          <button
+            class="button button--primary product-card__button"
+            type="button"
+            data-product="Кружка миньон"
+          >
+            Заказать
+          </button>
+        </article>
+
+        <article class="product-card">
+          <h3 class="product-card__title">Игрушка миньон</h3>
+
+          <img
+            class="product-card__image"
+            src="https://basket-10.wbbasket.ru/vol1439/part143958/143958250/images/big/1.webp"
+            alt="Игрушка в виде миньона"
+          >
+
+          <p class="product-card__description">
+            Мягкая игрушка в виде любимого миньона.
+            Подойдет для подарка детям и взрослым.
+          </p>
+
+          <p class="product-card__price">1000 руб.</p>
+
+          <button
+            class="button button--primary product-card__button"
+            type="button"
+            data-product="Игрушка миньон"
+          >
+            Заказать
+          </button>
+        </article>
+        <article class="product-card">
+            <h3 class="product-card__title">Постельное белье с миньонами</h3>
+            <img class="product-card__image" src="https://avatars.mds.yandex.net/get-mpic/5209746/img_id4419014423543863041.jpeg/orig"
+              alt="Постельное белье с миньонами">
+            <p class="product-card__description">
+              Мягкое и уютное постельное белье с миньонами. Сделано из хлопка, собранного лично миньонами (фейк инфа)
+            </p>
+            <p class="product-card__price">
+              Цена: 3500 руб.
+            </p>
+            <button class="button button--primary product-card__button"
+                    type="button"
+                    data-product="Постельное белье с миньонами"
+                    data-open-order-dialog>
+              Заказать
+            </button>
+
+          </article>
+          <article class="product-card">
+            <h3 class="product-card__title">Брелок с миньоном</h3>
+            <img class="product-card__image" src="https://avatars.mds.yandex.net/i?id=2a2918624eb78df026f655584a58ede7_l-5232826-images-thumbs&n=13"
+              alt="Брелок с миньоном">
+            <p class="product-card__description">
+              Веселый и прикольный брелок с миньоном. Отлично подойдет в виде аксессуара
+            </p>
+            <p class="product-card__price">
+              Цена: 300 руб.
+            </p>
+            <button class="button button--primary product-card__button"
+                    type="button"
+                    data-product="Брелок с миньоном"
+                    data-open-order-dialog>
+              Заказать
+            </button>
+
+          </article>
+          <article class="product-card">
+            <h3 class="product-card__title">Надувной миньон</h3>
+            <img class="product-card__image" src="https://avatars.mds.yandex.net/i?id=7a7d14e4db5bb34fc8d44646cedd1a4f_sr-3966851-images-thumbs&n=13"
+              alt="Надувной миньон">
+            <p class="product-card__description">
+              Надувной миньон, позволяющий стать настоящим миньоном
+            </p>
+            <p class="product-card__price">
+              Цена: бесценно.
+            </p>
+            <button class="button button--primary product-card__button"
+                    type="button"
+                    data-product="Надувной миньон"
+                    data-open-order-dialog>
+              Заказать
+            </button>
+
+          </article>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <h2 class="section__title">Отзывы покупателей</h2>
+
+      <div class="reviews__list">
+        <article class="reviews__card">
+          <h3 class="reviews__name">Елизавета добрая</h3>
+          <p class="reviews__rating">★★★★★</p>
+          <p class="reviews__product">Тапочки миньоны</p>
+          <p class="reviews__text">
+            Очень мягкие и удобные тапочки!
+            Выглядят точно как на фотографии.
+            Покупкой довольна! Мяу
+          </p>
+        </article>
+
+        <article class="reviews__card">
+          <h3 class="reviews__name">Оксана</h3>
+          <p class="reviews__rating">★★★★★</p>
+          <p class="reviews__product">Кружка миньон</p>
+          <p class="reviews__text">
+            Отличная кружка! Яркий рисунок,
+            удобная ручка. Теперь это моя любимая кружка. Мяу
+          </p>
+        </article>
+
+        <article class="reviews__card">
+          <h3 class="reviews__name">Елизавета кудрявая</h3>
+          <p class="reviews__rating">★★★★☆</p>
+          <p class="reviews__product">Игрушка миньон</p>
+          <p class="reviews__text">
+            Милая и приятная на ощупь игрушка.
+            Хорошее качество, отлично подошла для подарка. Гав
+          </p>
+        </article>
+      </div>
+
+      <a class="button button--primary reviews__button" href="reviews.html">
+        Написать свой отзыв
+      </a>
+    </section>
+
+    <aside class="aside-info">
+      <h2 class="aside-info__title">Информация</h2>
+      <p class="aside-info__text">
+        Это учебный проект интернет-магазина, созданный для практических занятий.
+      </p>
+    </aside>
+
+    <section class="section" id="contacts">
+      <h2 class="section__title">Обратная связь</h2>
+      <p class="section__description">
+        Если у вас возникли вопросы о товарах, оформлении заказа или доставке,
+  вы можете связаться с нами через форму обратной связи.
+      </p>
+      <button class="button button--primary" type="button" data-open-order-dialog>
+        Написать нам
+      </button>
+    </section>
+
+    <dialog class="order-dialog" id="order-dialog" aria-labelledby="order-dialog-title">
+      <h2 class="order-dialog__title" id="order-dialog-title">Оформление заявки</h2>
+
+      <form class="order-form" id="order-form" action="#" method="post" novalidate>
+        <input type="hidden" id="selected-product" name="product">
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-name">Имя</label>
+          <input class="order-form__input" type="text" id="order-name" name="name" placeholder="Введите ваше имя" minlength="2" autocomplete="given-name" required>
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-email">E-mail</label>
+          <input class="order-form__input" type="email" id="order-email" name="email" placeholder="example@mail.ru" autocomplete="email" required>
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-phone">Телефон</label>
+          <input class="order-form__input" type="tel" id="order-phone" name="phone" placeholder="+7 (900) 000-00-00" pattern="\+7 \([0-9]{3}\) [0-9]{3}-[0-9]{2}-[0-9]{2}" required>
+          <small>Формат: +7 (900) 000-00-00</small>
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-date">Дата связи</label>
+          <input class="order-form__input" type="date" id="order-date" name="date">
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-topic">Тема обращения</label>
+          <select class="order-form__input" id="order-topic" name="topic" required>
+            <option value="">Выберите тему</option>
+            <option value="product">Заказ товара</option>
+            <option value="consultation">Консультация</option>
+            <option value="delivery">Доставка</option>
+          </select>
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-comment">Комментарий</label>
+          <textarea class="order-form__input" id="order-comment" name="comment" rows="4" placeholder="Укажите дополнительную информацию"></textarea>
+        </div>
+
+        <div class="order-form__field">
+          <label class="order-form__label" for="order-agreement">
+            <input class="order-form__input order-form__input--checkbox" type="checkbox" id="order-agreement" name="agreement" required>
+            Согласен на обработку персональных данных
+          </label>
+        </div>
+
+        <div class="order-form__actions">
+          <button class="button button--secondary" id="close-order-dialog" type="button">Закрыть</button>
+          <button class="button button--primary" type="submit">Отправить заявку</button>
+        </div>
+      </form>
+    </dialog>
+
+    <p class="success-message" id="success-message" hidden>
+      Заявка успешно отправлена!
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">&copy; 2026 Учебный проект. Все права защищены.</p>
+    <p class="site-footer__text">Дисциплина: Фронтенд и бэкенд разработка</p>
+  </footer>
+
+  <a class="back-to-top" href="#top" aria-label="Вернуться наверх">↑</a>
+</body>
+</html>
